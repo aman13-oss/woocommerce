@@ -1,0 +1,4 @@
+Significance: patch
+Type: fix
+
+Make the quantity selector inherit the theme font and remove the product-page-only bold quantity styling.
